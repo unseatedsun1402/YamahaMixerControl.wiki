@@ -25,7 +25,7 @@
 | USB / DIN / Network  |
 +----------+-----------+
            |
-           | Yamaha SysEx
+           | Yamaha SysEx / MIDI NRPN
            v
 +----------------------+
 | Yamaha Mixer         |
