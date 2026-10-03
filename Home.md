@@ -41,35 +41,6 @@ Modular control architecture
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="___1dmoc29 f10pi13n ftgm304 f1enuhaj fdclmfp f1nbblvp fat0sn4 f1ov4xf1 fekwl8i f1lmfglv f1oz7aqm f1abmfm4 f1w619qj f16h0jq8">
 Model | Status
 -- | --
@@ -82,5 +53,29 @@ Yamaha DM2000 | Planned
 
 </div></div>
 <p><em>Support levels may vary depending on available SysEx documentation and testing.</em></p></div></td></tr><tr></tr></tbody></html><!--EndFragment-->
+
+
+
+
+Why Use the OS MIDI Layer?
+
+Rather than requiring dedicated hardware, Yamaha Mixer Control uses the operating system's MIDI facilities.
+
+Benefits include:
+
+Support for inexpensive USB-MIDI adapters
+Compatibility with professional multi-port MIDI interfaces
+Cross-platform operation
+Easier installation and maintenance
+Integration with existing MIDI workflows
+
+This approach allows the application to run on standard computers while using readily available MIDI hardware.
+
+Project Goals
+Extend the useful life of Yamaha digital consoles.
+Provide modern browser-based remote control.
+Support legacy mixers no longer actively supported by the manufacturer.
+Allow integration using standard MIDI hardware.
+Create a platform that can be extended to additional Yamaha product ranges.
 </body>
 </html>
