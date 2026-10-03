@@ -53,8 +53,7 @@ Yamaha DM2000 | Planned
 </div></div>
 <p><em>Support levels may vary depending on available SysEx documentation and testing.</em></p>
 
-
-Why Use the OS MIDI Layer?
+<h2>Why Use the OS MIDI Layer?</h2>
 
 Rather than requiring dedicated hardware, Yamaha Mixer Control uses the operating system's MIDI facilities.
 
