@@ -17,7 +17,6 @@
 <h2>Supported Consoles</h2>
 <p>The project is designed around Yamaha's MIDI implementation used across several console families.</p>
 <p>Current and planned support includes:</p>
-<div class="___5wvz9a0 ftgm304 f1oy3dpc fm6nont f48hbct" role="presentation" data-stable-ignore="true" tabindex="0" data-tabster="{&quot;restorer&quot;:{&quot;type&quot;:1}}" aria-expanded="false">
 
 Features
 Real-Time MIDI Communication
