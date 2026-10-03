@@ -53,21 +53,7 @@ Yamaha DM2000 | Planned
 </div></div>
 <p><em>Support levels may vary depending on available SysEx documentation and testing.</em></p>
 
-<h2>Why Use the OS MIDI Layer?</h2>
-
-Rather than requiring dedicated hardware, Yamaha Mixer Control uses the operating system's MIDI facilities.
-
-Benefits include:
-
-Support for inexpensive USB-MIDI adapters
-Compatibility with professional multi-port MIDI interfaces
-Cross-platform operation
-Easier installation and maintenance
-Integration with existing MIDI workflows
-
-This approach allows the application to run on standard computers while using readily available MIDI hardware.
-
-Project Goals
+<h3>roject Goals</h3>
 Extend the useful life of Yamaha digital consoles.
 Provide modern browser-based remote control.
 Support legacy mixers no longer actively supported by the manufacturer.
