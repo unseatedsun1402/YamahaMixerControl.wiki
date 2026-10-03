@@ -51,7 +51,7 @@ Yamaha DM1000 | Planned
 Yamaha DM2000 | Planned
 
 </div></div>
-<p><em>Support levels may vary depending on available SysEx documentation and testing.</em></p></div></td></tr><tr></tr></tbody></html>
+<p><em>Support levels may vary depending on available SysEx documentation and testing.</em></p>
 
 
 Why Use the OS MIDI Layer?
