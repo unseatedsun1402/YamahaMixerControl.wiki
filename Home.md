@@ -11,7 +11,7 @@ tr th, tr td {
 tr th {
     background-color: #f5f5f5;
 }
-</style></head><tbody contenteditable="false"><tr><td style="vertical-align:top"><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><h1>Yamaha Mixer Control</h1>
+<h1>Yamaha Mixer Control</h1>
 <p>A web-based remote control and monitoring application for Yamaha digital mixing consoles using MIDI SysEx communication.</p>
 <p>The project provides a modern browser-based interface for a range of Yamaha digital mixers, allowing mixer parameters, channel names and status information to be viewed and controlled remotely from any device on the network.</p>
 <hr>
