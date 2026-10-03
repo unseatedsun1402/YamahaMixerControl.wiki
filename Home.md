@@ -19,6 +19,26 @@
 <p>Current and planned support includes:</p>
 <div class="___5wvz9a0 ftgm304 f1oy3dpc fm6nont f48hbct" role="presentation" data-stable-ignore="true" tabindex="0" data-tabster="{&quot;restorer&quot;:{&quot;type&quot;:1}}" aria-expanded="false">
 
+Features
+Real-Time MIDI Communication
+Direct MIDI input and output
+Yamaha SysEx protocol support
+Live parameter updates
+Bi-directional communication
+Channel Name Monitoring
+Automatic assembly of multi-packet channel names
+Real-time channel label updates
+Context-aware channel handling
+Browser-Based Control
+No proprietary client software required
+Access through standard web browsers
+Responsive interface for desktop and mobile devices
+Extensible Architecture
+JSON-based SysEx mapping definitions
+Automatic parameter discovery
+Support for multiple mixer families
+Modular control architecture
+
 
 
 
